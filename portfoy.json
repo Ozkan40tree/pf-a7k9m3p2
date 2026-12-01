@@ -1,5 +1,5 @@
 {
-  "olusturma_tarihi": "2026-12-01T16:31:18+03:00",
+  "olusturma_tarihi": "2026-12-01T18:36:06+03:00",
   "milat": "2026-06-01",
   "portfoyler": {
     "ozkan": [
@@ -75,10 +75,10 @@
         "kod_orjinal": "BTC",
         "adet": 0.065751,
         "maliyet": 3631243.0,
-        "guncel_tl": 203001.346926,
+        "guncel_tl": 203253.370509,
         "onceki_tl": 198689.13334200002,
-        "gunluk_kazanc_tl": 4312.213583999983,
-        "gunluk_yuzde": 2.17033187042869,
+        "gunluk_kazanc_tl": 4564.237166999985,
+        "gunluk_yuzde": 2.2971750343002633,
         "fiyat_eksik": false
       },
       {
@@ -114,10 +114,10 @@
         "kod_orjinal": "ARDYZ",
         "adet": 2215.0,
         "maliyet": 51.58,
-        "guncel_tl": 99940.79999999999,
+        "guncel_tl": 100206.6,
         "onceki_tl": 97681.5,
-        "gunluk_kazanc_tl": 2259.2999999999884,
-        "gunluk_yuzde": 2.312925170068015,
+        "gunluk_kazanc_tl": 2525.100000000006,
+        "gunluk_yuzde": 2.585034013605448,
         "fiyat_eksik": false
       },
       {
@@ -140,10 +140,10 @@
         "kod_orjinal": "TCKRC",
         "adet": 2130.0,
         "maliyet": 130.97,
-        "guncel_tl": 254109.0,
+        "guncel_tl": 253896.0,
         "onceki_tl": 252831.0,
-        "gunluk_kazanc_tl": 1278.0,
-        "gunluk_yuzde": 0.5054759898904801,
+        "gunluk_kazanc_tl": 1065.0,
+        "gunluk_yuzde": 0.42122999157540014,
         "fiyat_eksik": false
       },
       {
@@ -153,10 +153,10 @@
         "kod_orjinal": "MPARK",
         "adet": 306.0,
         "maliyet": 466.97,
-        "guncel_tl": 127525.5,
+        "guncel_tl": 127678.5,
         "onceki_tl": 126760.5,
-        "gunluk_kazanc_tl": 765.0,
-        "gunluk_yuzde": 0.6035003017501509,
+        "gunluk_kazanc_tl": 918.0,
+        "gunluk_yuzde": 0.724200362100181,
         "fiyat_eksik": false
       },
       {
@@ -166,10 +166,10 @@
         "kod_orjinal": "ORZAX",
         "adet": 874.0,
         "maliyet": 65.2,
-        "guncel_tl": 55848.6,
+        "guncel_tl": 56110.8,
         "onceki_tl": 56110.8,
-        "gunluk_kazanc_tl": -262.20000000000437,
-        "gunluk_yuzde": -0.467289719626176,
+        "gunluk_kazanc_tl": 0.0,
+        "gunluk_yuzde": 0.0,
         "fiyat_eksik": false
       }
     ],
