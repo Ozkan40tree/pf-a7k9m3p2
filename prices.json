@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-01T18:36:06+03:00",
+  "son_guncelleme": "2026-12-02T07:48:55+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
@@ -10,17 +10,17 @@
   },
   "kurlar": {
     "usd_try": {
-      "guncel": 50.7984,
-      "onceki": 50.7842
+      "guncel": 50.8384,
+      "onceki": 50.7984
     },
     "eur_try": {
-      "guncel": 55.3621,
-      "onceki": 55.5956
+      "guncel": 55.2524,
+      "onceki": 55.3621
     }
   },
   "gram_altin_tl": {
-    "guncel": 5928.161,
-    "onceki": 5964.819
+    "guncel": 5915.783,
+    "onceki": 5928.161
   },
   "hisseler": {
     "ARDYZ": {
@@ -51,50 +51,50 @@
   },
   "fonlar_ve_emeklilik": {
     "FFC": {
-      "guncel": 0.087188,
-      "onceki": 0.085167,
+      "guncel": 0.089359,
+      "onceki": 0.087188,
       "yilbasi": 0.099452
     },
     "GHU": {
-      "guncel": 0.270206,
-      "onceki": 0.271529,
+      "guncel": 0.274178,
+      "onceki": 0.270206,
       "yilbasi": 0.319144
     },
     "HES": {
-      "guncel": 0.579264,
-      "onceki": 0.584204,
+      "guncel": 0.591697,
+      "onceki": 0.579264,
       "yilbasi": 0.801649
     },
     "IJC": {
-      "guncel": 12.481295,
-      "onceki": 12.267065,
+      "guncel": 12.830464,
+      "onceki": 12.481295,
       "yilbasi": 16.488548
     },
     "KEZ": {
-      "guncel": 0.474073,
-      "onceki": 0.476372,
+      "guncel": 0.479575,
+      "onceki": 0.474073,
       "yilbasi": 0.512718
     },
     "KPC": {
-      "guncel": 17.900974,
-      "onceki": 18.072334,
+      "guncel": 0.0,
+      "onceki": 17.900974,
       "yilbasi": 21.685601
     },
     "KTJ": {
-      "guncel": 2.501945,
-      "onceki": 2.430848,
+      "guncel": 0.0,
+      "onceki": 2.501945,
       "yilbasi": 2.698068
     },
     "TFF": {
-      "guncel": 40.539306,
-      "onceki": 40.031033,
+      "guncel": 0.0,
+      "onceki": 40.539306,
       "yilbasi": 38.596631
     }
   },
   "kripto": {
     "BTC": {
-      "guncel": 3091259.0,
-      "onceki": 3021842.0,
+      "guncel": 3052446.0,
+      "onceki": 3027811.0,
       "yilbasi": 3720444.0
     }
   }
