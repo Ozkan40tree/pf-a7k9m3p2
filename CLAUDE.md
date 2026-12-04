@@ -734,6 +734,16 @@ Python `http.server` cache header göndermiyor, ama tarayıcı yine de cache'ley
 - **Doktrin:** Cron'la repoya yazan birden fazla workflow varsa hepsi aynı concurrency grubunu paylaşmalı, push'lar da tekrar denemeli olmalı. Hata mailinde "No jobs were run" yazsa bile önce hangi **adımın** düştüğüne bak (public repo: `api.github.com/repos/<repo>/actions/runs/<id>/jobs` giriş gerektirmez).
 - **Zararsız uyarılar (aynı maillerde):** "Node.js 20 deprecated" (GitHub altyapısı), "Egress is over the account limit" (pip cache yüklenemedi, paketler baştan indirildi; iş sadece yavaşladı).
 
+**12.6.13 — Alt bağımlılık PyPI'dan silindi → tüm cron'lar "Bagimliliklari yukle"de düştü (2–4 Ara 2026):**
+- **Ne oldu:** 2 Ara sabahından itibaren hem `portfoy-guncelle` hem `benchmark-guncelle` her çalışmada ~12 sn'de düştü ("All jobs have failed"). Dashboard 1 Ara akşamında takıldı, 2 ve 3 Ara kapanış snapshot'ları yazılmadı.
+- **Sebep:** borsapy (0.10.0 ve en yeni 0.11.0) `tradingview-screener>=3.0.0` paketini zorunlu bağımlılık olarak istiyor. Bu paket **PyPI'dan ve GitHub'dan tamamen kaldırıldı** (ikisi de 404). borsapy ayrıca `__init__.py`'de `scanner` modülünü hemen import ettiği için paket yoksa `import borsapy` da patlıyor → script borsapy'yi devre dışı bırakıp yfinance'e düşerdi (Actions'tan çalışmaz, §12.6.3).
+- **Teşhis yöntemi:** Repoda değişiklik yoktu (son commit sadece JSON). Lokalde temiz `python3.11 -m venv` + `pip install -r requirements.txt` ile hata birebir üretildi: `No matching distribution found for tradingview-screener>=3.0.0 (from borsapy)`.
+- **Çözüm:**
+  1. `vendor/tradingview-screener-stub/` — aynı isim ve 3.0.0 sürümlü boş yer tutucu paket (`Query`/`col` çağrılırsa açık hata verir). `requirements.txt`'te borsapy'den **önce** `./vendor/tradingview-screener-stub` satırı. Bizim kullandığımız `Ticker/Fund/FX/Crypto/Index` bu pakete hiç dokunmuyor; sadece tarama (scanner) çalışmaz, onu kullanmıyoruz.
+  2. **Test sırasında bulunan ikinci risk:** TEFAS/borsapy henüz açıklanmamış günü `Price = 0` döndürebiliyor (4 Ara'da KPC). Script bunu gerçek fiyat sanıp fonu ₺0 gösterirdi; `gecmis_kaydet` koruması (§14.2) sadece `None` yakaladığı için 0'ı kaçırırdı. `fiyat_guncelle.py`'deki 7 fiyat okuma noktasına ve `benchmark_fiyat.py`'deki 4 seriye **`> 0` filtresi** eklendi.
+- **Kaldırma şartı:** borsapy bu bağımlılığı kaldırırsa veya paket geri gelirse `vendor/` klasörü ve requirements satırı silinir.
+- **Doktrin:** Sabitlenmiş (`==`) sürümler alt bağımlılıkları sabitlemez; alt paket silinirse kurulum kırılır. Cron'lar toplu düşerse ve repoda değişiklik yoksa önce **temiz venv'de `pip install -r requirements.txt`** dene. Ayrıca fiyat kaynağından gelen `0`'ı her zaman "veri yok" say.
+
 ### 12.7 Mimari kararlar
 
 **Privacy modu nasıl çalışır:**

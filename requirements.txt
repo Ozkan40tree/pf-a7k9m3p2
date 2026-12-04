@@ -1,6 +1,7 @@
 gspread==6.1.4
 google-auth==2.35.0
 yfinance==0.2.50
+./vendor/tradingview-screener-stub
 borsapy==0.10.0
 requests==2.32.3
 pandas==2.2.3

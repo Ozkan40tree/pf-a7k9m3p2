@@ -80,7 +80,7 @@ def borsapy_index_seri(sembol, baslangic, bitis):
         seri = {}
         for tarih, row in df.iterrows():
             fiyat = row.get("Close")
-            if fiyat is None or pd.isna(fiyat):
+            if fiyat is None or pd.isna(fiyat) or float(fiyat) <= 0:  # 0 = henuz aciklanmamis gun (§12.6.13)
                 continue
             seri[pd.to_datetime(tarih).strftime("%Y-%m-%d")] = float(fiyat)
         return seri
@@ -101,7 +101,7 @@ def borsapy_fx_seri(asset, baslangic, bitis):
         seri = {}
         for tarih, row in df.iterrows():
             fiyat = row.get("Close")
-            if fiyat is None or pd.isna(fiyat):
+            if fiyat is None or pd.isna(fiyat) or float(fiyat) <= 0:  # 0 = henuz aciklanmamis gun (§12.6.13)
                 continue
             seri[pd.to_datetime(tarih).strftime("%Y-%m-%d")] = float(fiyat)
         return seri
@@ -122,7 +122,7 @@ def borsapy_fund_seri(kod, baslangic, bitis):
         seri = {}
         for tarih, row in df.iterrows():
             fiyat = row.get("Price")
-            if fiyat is None or pd.isna(fiyat):
+            if fiyat is None or pd.isna(fiyat) or float(fiyat) <= 0:  # 0 = henuz aciklanmamis gun (§12.6.13)
                 continue
             seri[pd.to_datetime(tarih).strftime("%Y-%m-%d")] = float(fiyat)
         return seri
@@ -261,7 +261,7 @@ def yae_seri(baslangic, bitis):
         seri = {}
         for tarih, row in df.iterrows():
             fiyat = row.get("Price")
-            if fiyat is None or pd.isna(fiyat):
+            if fiyat is None or pd.isna(fiyat) or float(fiyat) <= 0:  # 0 = henuz aciklanmamis gun (§12.6.13)
                 continue
             seri[pd.to_datetime(tarih).strftime("%Y-%m-%d")] = float(fiyat)
         return seri

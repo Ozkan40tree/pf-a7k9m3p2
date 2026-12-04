@@ -313,7 +313,7 @@ def yfinance_fiyat(sembol, retries=3):
                     time.sleep(2)
                     continue
                 return None
-            kapanis = hist["Close"].dropna().tolist()
+            kapanis = [x for x in hist["Close"].dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
             if not kapanis:
                 return None
             guncel = float(kapanis[-1])
@@ -341,7 +341,7 @@ def borsapy_hisse(kod):
         hist = t.history(period="5d")
         if hist.empty or len(hist) < 1:
             return None
-        kapanis = hist["Close"].dropna().tolist()
+        kapanis = [x for x in hist["Close"].dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
         if not kapanis:
             return None
         guncel = float(kapanis[-1])
@@ -361,7 +361,7 @@ def borsapy_kur(sembol):
         hist = fx.history(period="5d")
         if hist.empty or len(hist) < 1:
             return None
-        kapanis = hist["Close"].dropna().tolist()
+        kapanis = [x for x in hist["Close"].dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
         if not kapanis:
             return None
         guncel = float(kapanis[-1])
@@ -395,7 +395,7 @@ def borsapy_gram_altin_fx():
         hist = fx.history(period="5d")
         if hist.empty or len(hist) < 1:
             return None
-        kapanis = hist["Close"].dropna().tolist()
+        kapanis = [x for x in hist["Close"].dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
         if not kapanis:
             return None
         guncel = float(kapanis[-1])
@@ -415,7 +415,7 @@ def borsapy_btc_tl():
         hist = c.history(period="5d")
         if hist.empty or len(hist) < 1:
             return None
-        kapanis = hist["Close"].dropna().tolist()
+        kapanis = [x for x in hist["Close"].dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
         if not kapanis:
             return None
         guncel = float(kapanis[-1])
@@ -442,7 +442,7 @@ def borsapy_fon(kod):
             fiyat_kol = hist["Close"]
         else:
             return None
-        kapanis = fiyat_kol.dropna().tolist()
+        kapanis = [x for x in fiyat_kol.dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
         if not kapanis:
             return None
         guncel = float(kapanis[-1])
@@ -672,7 +672,7 @@ def tefas_fiyat_toplu(kodlar):
                         log(f"TEFAS bos: {kod}", "WARN")
                         continue
                     df = df.sort_values("date")
-                    fiyatlar = df["price"].dropna().tolist()
+                    fiyatlar = [x for x in df["price"].dropna().tolist() if x > 0]  # TEFAS/borsapy bazen henuz aciklanmamis gunu 0 doner (bkz CLAUDE.md §12.6.13)
                     if not fiyatlar:
                         continue
                     guncel = float(fiyatlar[-1])
