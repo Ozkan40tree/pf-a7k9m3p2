@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-08T07:38:19+03:00",
+  "son_guncelleme": "2026-12-08T10:33:29+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
@@ -24,56 +24,56 @@
   },
   "hisseler": {
     "ARDYZ": {
-      "guncel": 39.84,
-      "onceki": 41.48,
+      "guncel": 39.68,
+      "onceki": 39.84,
       "yilbasi": 50.5
     },
     "MPARK": {
-      "guncel": 411.0,
-      "onceki": 430.0,
+      "guncel": 414.0,
+      "onceki": 411.0,
       "yilbasi": 463.0
     },
     "ORZAX": {
-      "guncel": 59.0,
-      "onceki": 62.0,
+      "guncel": 59.8,
+      "onceki": 59.0,
       "yilbasi": 64.75
     },
     "TCKRC": {
-      "guncel": 114.8,
-      "onceki": 121.5,
+      "guncel": 114.4,
+      "onceki": 114.8,
       "yilbasi": 131.7
     },
     "TRGYO": {
-      "guncel": 78.8,
-      "onceki": 81.2,
+      "guncel": 78.9,
+      "onceki": 78.8,
       "yilbasi": 99.95
     }
   },
   "fonlar_ve_emeklilik": {
+    "GHU": {
+      "guncel": 0.265299,
+      "onceki": 0.270797,
+      "yilbasi": 0.319144
+    },
+    "HES": {
+      "guncel": 0.564451,
+      "onceki": 0.577317,
+      "yilbasi": 0.801649
+    },
+    "KEZ": {
+      "guncel": 0.468058,
+      "onceki": 0.475161,
+      "yilbasi": 0.512718
+    },
     "FFC": {
       "guncel": 0.087958,
       "onceki": 0.087958,
       "yilbasi": 0.099452
     },
-    "GHU": {
-      "guncel": 0.270797,
-      "onceki": 0.270797,
-      "yilbasi": 0.319144
-    },
-    "HES": {
-      "guncel": 0.577317,
-      "onceki": 0.577317,
-      "yilbasi": 0.801649
-    },
     "IJC": {
       "guncel": 12.828355,
       "onceki": 12.828355,
       "yilbasi": 16.488548
-    },
-    "KEZ": {
-      "guncel": 0.475161,
-      "onceki": 0.475161,
-      "yilbasi": 0.512718
     },
     "KPC": {
       "guncel": 17.966211,
@@ -93,7 +93,7 @@
   },
   "kripto": {
     "BTC": {
-      "guncel": 2407281.0,
+      "guncel": 2424303.0,
       "onceki": 2420240.0,
       "yilbasi": 3720444.0
     }
