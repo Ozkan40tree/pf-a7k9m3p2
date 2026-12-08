@@ -1,12 +1,12 @@
 {
-  "son_guncelleme": "2026-12-08T03:40:00+03:00",
+  "son_guncelleme": "2026-12-08T07:38:19+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
     "btc_kaynak": "borsapy",
     "hisse_kaynak": "borsapy",
     "altin_kaynak": "borsapy",
-    "fon_kaynak": "borsapy"
+    "fon_kaynak": "onceki_snapshot"
   },
   "kurlar": {
     "usd_try": {
@@ -52,48 +52,48 @@
   "fonlar_ve_emeklilik": {
     "FFC": {
       "guncel": 0.087958,
-      "onceki": 0.089125,
+      "onceki": 0.087958,
       "yilbasi": 0.099452
     },
     "GHU": {
       "guncel": 0.270797,
-      "onceki": 0.268823,
+      "onceki": 0.270797,
       "yilbasi": 0.319144
     },
     "HES": {
       "guncel": 0.577317,
-      "onceki": 0.579153,
+      "onceki": 0.577317,
       "yilbasi": 0.801649
     },
     "IJC": {
       "guncel": 12.828355,
-      "onceki": 12.906161,
+      "onceki": 12.828355,
       "yilbasi": 16.488548
     },
     "KEZ": {
       "guncel": 0.475161,
-      "onceki": 0.472232,
+      "onceki": 0.475161,
       "yilbasi": 0.512718
     },
     "KPC": {
       "guncel": 17.966211,
-      "onceki": 17.813652,
+      "onceki": 17.966211,
       "yilbasi": 21.685601
     },
     "KTJ": {
       "guncel": 2.560077,
-      "onceki": 2.58112,
+      "onceki": 2.560077,
       "yilbasi": 2.698068
     },
     "TFF": {
       "guncel": 40.868756,
-      "onceki": 41.079601,
+      "onceki": 40.868756,
       "yilbasi": 38.596631
     }
   },
   "kripto": {
     "BTC": {
-      "guncel": 2401783.0,
+      "guncel": 2407281.0,
       "onceki": 2420240.0,
       "yilbasi": 3720444.0
     }
