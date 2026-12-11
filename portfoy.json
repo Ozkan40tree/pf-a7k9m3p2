@@ -1,5 +1,5 @@
 {
-  "olusturma_tarihi": "2026-12-10T18:35:59+03:00",
+  "olusturma_tarihi": "2026-12-11T03:27:48+03:00",
   "milat": "2026-06-01",
   "portfoyler": {
     "ozkan": [
@@ -75,10 +75,10 @@
         "kod_orjinal": "BTC",
         "adet": 0.065751,
         "maliyet": 3631243.0,
-        "guncel_tl": 159250.828779,
-        "onceki_tl": 169226.63625,
-        "gunluk_kazanc_tl": -9975.807471000007,
-        "gunluk_yuzde": -5.894939290917925,
+        "guncel_tl": 157127.268732,
+        "onceki_tl": 157789.90731,
+        "gunluk_kazanc_tl": -662.6385780000128,
+        "gunluk_yuzde": -0.41994991270143023,
         "fiyat_eksik": false
       },
       {
@@ -220,10 +220,10 @@
         "kod_orjinal": "24ayar",
         "adet": 301.86,
         "maliyet": null,
-        "guncel_tl": 1896403.4528400002,
-        "onceki_tl": 1865743.8345,
-        "gunluk_kazanc_tl": 30659.618340000045,
-        "gunluk_yuzde": 1.6432919553619485,
+        "guncel_tl": 1834106.79348,
+        "onceki_tl": 1896403.4528400002,
+        "gunluk_kazanc_tl": -62296.659360000165,
+        "gunluk_yuzde": -3.284989766639923,
         "fiyat_eksik": false
       },
       {
