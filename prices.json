@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-16T14:31:11+03:00",
+  "son_guncelleme": "2026-12-16T16:31:07+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
@@ -24,22 +24,22 @@
   },
   "hisseler": {
     "ARDYZ": {
-      "guncel": 43.3,
+      "guncel": 43.82,
       "onceki": 42.38,
       "yilbasi": 50.5
     },
     "MPARK": {
-      "guncel": 447.0,
+      "guncel": 446.75,
       "onceki": 451.0,
       "yilbasi": 463.0
     },
     "ORZAX": {
-      "guncel": 63.8,
+      "guncel": 63.65,
       "onceki": 64.85,
       "yilbasi": 64.75
     },
     "TCKRC": {
-      "guncel": 104.2,
+      "guncel": 102.6,
       "onceki": 107.7,
       "yilbasi": 131.7
     },
@@ -50,6 +50,11 @@
     }
   },
   "fonlar_ve_emeklilik": {
+    "FFC": {
+      "guncel": 0.087227,
+      "onceki": 0.088449,
+      "yilbasi": 0.099452
+    },
     "GHU": {
       "guncel": 0.267979,
       "onceki": 0.268792,
@@ -60,40 +65,35 @@
       "onceki": 0.571641,
       "yilbasi": 0.801649
     },
+    "IJC": {
+      "guncel": 12.388953,
+      "onceki": 12.495313,
+      "yilbasi": 16.488548
+    },
     "KEZ": {
       "guncel": 0.474326,
       "onceki": 0.474765,
       "yilbasi": 0.512718
+    },
+    "KPC": {
+      "guncel": 17.814461,
+      "onceki": 17.865056,
+      "yilbasi": 21.685601
     },
     "KTJ": {
       "guncel": 2.515474,
       "onceki": 2.565698,
       "yilbasi": 2.698068
     },
-    "FFC": {
-      "guncel": 0.087227,
-      "onceki": 0.087227,
-      "yilbasi": 0.099452
-    },
-    "IJC": {
-      "guncel": 12.388953,
-      "onceki": 12.388953,
-      "yilbasi": 16.488548
-    },
-    "KPC": {
-      "guncel": 17.814461,
-      "onceki": 17.814461,
-      "yilbasi": 21.685601
-    },
     "TFF": {
       "guncel": 39.352195,
-      "onceki": 39.352195,
+      "onceki": 39.710938,
       "yilbasi": 38.596631
     }
   },
   "kripto": {
     "BTC": {
-      "guncel": 2255350.0,
+      "guncel": 2246630.0,
       "onceki": 2268999.0,
       "yilbasi": 3720444.0
     }

@@ -1,5 +1,5 @@
 {
-  "olusturma_tarihi": "2026-12-16T14:31:11+03:00",
+  "olusturma_tarihi": "2026-12-16T16:31:07+03:00",
   "milat": "2026-06-01",
   "portfoyler": {
     "ozkan": [
@@ -11,9 +11,9 @@
         "adet": 6532.0,
         "maliyet": 21.99,
         "guncel_tl": 116364.059252,
-        "onceki_tl": 116364.059252,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 116694.54579199999,
+        "gunluk_kazanc_tl": -330.4865399999835,
+        "gunluk_yuzde": -0.283206501003957,
         "fiyat_eksik": false
       },
       {
@@ -24,9 +24,9 @@
         "adet": 6751.0,
         "maliyet": 31.12,
         "guncel_tl": 265666.668445,
-        "onceki_tl": 265666.668445,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 268088.542438,
+        "gunluk_kazanc_tl": -2421.8739929999574,
+        "gunluk_yuzde": -0.9033858631090349,
         "fiyat_eksik": false
       },
       {
@@ -50,9 +50,9 @@
         "adet": 10201424.0,
         "maliyet": null,
         "guncel_tl": 889839.611248,
-        "onceki_tl": 889839.611248,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 902305.751376,
+        "gunluk_kazanc_tl": -12466.140128000057,
+        "gunluk_yuzde": -1.3815871293061601,
         "fiyat_eksik": false
       },
       {
@@ -75,10 +75,10 @@
         "kod_orjinal": "BTC",
         "adet": 0.065751,
         "maliyet": 3631243.0,
-        "guncel_tl": 148291.51785,
+        "guncel_tl": 147718.16913,
         "onceki_tl": 149188.953249,
-        "gunluk_kazanc_tl": -897.435399000009,
-        "gunluk_yuzde": -0.6015427948624101,
+        "gunluk_kazanc_tl": -1470.784119000018,
+        "gunluk_yuzde": -0.985853233077682,
         "fiyat_eksik": false
       },
       {
@@ -114,10 +114,10 @@
         "kod_orjinal": "ARDYZ",
         "adet": 2215.0,
         "maliyet": 51.58,
-        "guncel_tl": 95909.5,
+        "guncel_tl": 97061.3,
         "onceki_tl": 93871.70000000001,
-        "gunluk_kazanc_tl": 2037.7999999999884,
-        "gunluk_yuzde": 2.1708352996696427,
+        "gunluk_kazanc_tl": 3189.5999999999913,
+        "gunluk_yuzde": 3.3978291647003207,
         "fiyat_eksik": false
       },
       {
@@ -140,10 +140,10 @@
         "kod_orjinal": "TCKRC",
         "adet": 2130.0,
         "maliyet": 130.97,
-        "guncel_tl": 221946.0,
+        "guncel_tl": 218538.0,
         "onceki_tl": 229401.0,
-        "gunluk_kazanc_tl": -7455.0,
-        "gunluk_yuzde": -3.2497678737233056,
+        "gunluk_kazanc_tl": -10863.0,
+        "gunluk_yuzde": -4.735376044568245,
         "fiyat_eksik": false
       },
       {
@@ -153,10 +153,10 @@
         "kod_orjinal": "MPARK",
         "adet": 306.0,
         "maliyet": 466.97,
-        "guncel_tl": 136782.0,
+        "guncel_tl": 136705.5,
         "onceki_tl": 138006.0,
-        "gunluk_kazanc_tl": -1224.0,
-        "gunluk_yuzde": -0.8869179600886918,
+        "gunluk_kazanc_tl": -1300.5,
+        "gunluk_yuzde": -0.9423503325942351,
         "fiyat_eksik": false
       },
       {
@@ -166,10 +166,10 @@
         "kod_orjinal": "ORZAX",
         "adet": 874.0,
         "maliyet": 65.2,
-        "guncel_tl": 55761.2,
+        "guncel_tl": 55630.1,
         "onceki_tl": 56678.899999999994,
-        "gunluk_kazanc_tl": -917.6999999999971,
-        "gunluk_yuzde": -1.6191210485736265,
+        "gunluk_kazanc_tl": -1048.7999999999956,
+        "gunluk_yuzde": -1.850424055512714,
         "fiyat_eksik": false
       }
     ],
@@ -208,9 +208,9 @@
         "adet": 7299919.0,
         "maliyet": null,
         "guncel_tl": 636750.034613,
-        "onceki_tl": 636750.034613,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 645670.535631,
+        "gunluk_kazanc_tl": -8920.501017999952,
+        "gunluk_yuzde": -1.3815871293061464,
         "fiyat_eksik": false
       },
       {
@@ -234,9 +234,9 @@
         "adet": 12034.0,
         "maliyet": 16.61,
         "guncel_tl": 149088.660402,
-        "onceki_tl": 149088.660402,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 150368.596642,
+        "gunluk_kazanc_tl": -1279.936239999981,
+        "gunluk_yuzde": -0.8511991656391354,
         "fiyat_eksik": false
       },
       {
@@ -247,9 +247,9 @@
         "adet": 2433.0,
         "maliyet": 41.08,
         "guncel_tl": 95743.89043500001,
-        "onceki_tl": 95743.89043500001,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 96616.712154,
+        "gunluk_kazanc_tl": -872.821718999985,
+        "gunluk_yuzde": -0.9033858631090352,
         "fiyat_eksik": false
       },
       {
@@ -260,9 +260,9 @@
         "adet": 24672.0,
         "maliyet": 21.99,
         "guncel_tl": 439518.38179200003,
-        "onceki_tl": 439518.38179200003,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "onceki_tl": 440766.661632,
+        "gunluk_kazanc_tl": -1248.2798399999738,
+        "gunluk_yuzde": -0.28320650100396516,
         "fiyat_eksik": false
       }
     ]
