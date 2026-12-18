@@ -1,5 +1,5 @@
 {
-  "olusturma_tarihi": "2026-12-18T10:31:12+03:00",
+  "olusturma_tarihi": "2026-12-18T12:31:04+03:00",
   "milat": "2026-06-01",
   "portfoyler": {
     "ozkan": [
@@ -75,10 +75,10 @@
         "kod_orjinal": "BTC",
         "adet": 0.065751,
         "maliyet": 3631243.0,
-        "guncel_tl": 150884.14553100002,
+        "guncel_tl": 150703.92204,
         "onceki_tl": 150124.72148100002,
-        "gunluk_kazanc_tl": 759.4240500000014,
-        "gunluk_yuzde": 0.5058620875417346,
+        "gunluk_kazanc_tl": 579.2005589999899,
+        "gunluk_yuzde": 0.38581291161515613,
         "fiyat_eksik": false
       },
       {
@@ -114,10 +114,10 @@
         "kod_orjinal": "ARDYZ",
         "adet": 2215.0,
         "maliyet": 51.58,
-        "guncel_tl": 97061.3,
+        "guncel_tl": 95112.09999999999,
         "onceki_tl": 97061.3,
-        "gunluk_kazanc_tl": 0.0,
-        "gunluk_yuzde": 0.0,
+        "gunluk_kazanc_tl": -1949.2000000000116,
+        "gunluk_yuzde": -2.00821542674579,
         "fiyat_eksik": false
       },
       {
@@ -127,10 +127,10 @@
         "kod_orjinal": "TRGYO",
         "adet": 1197.0,
         "maliyet": 85.5,
-        "guncel_tl": 99530.55,
+        "guncel_tl": 98872.2,
         "onceki_tl": 99829.8,
-        "gunluk_kazanc_tl": -299.25,
-        "gunluk_yuzde": -0.2997601918465228,
+        "gunluk_kazanc_tl": -957.6000000000058,
+        "gunluk_yuzde": -0.9592326139088787,
         "fiyat_eksik": false
       },
       {
@@ -140,10 +140,10 @@
         "kod_orjinal": "TCKRC",
         "adet": 2130.0,
         "maliyet": 130.97,
-        "guncel_tl": 233661.0,
+        "guncel_tl": 230679.0,
         "onceki_tl": 228975.0,
-        "gunluk_kazanc_tl": 4686.0,
-        "gunluk_yuzde": 2.0465116279069764,
+        "gunluk_kazanc_tl": 1704.0,
+        "gunluk_yuzde": 0.7441860465116279,
         "fiyat_eksik": false
       },
       {
@@ -153,10 +153,10 @@
         "kod_orjinal": "MPARK",
         "adet": 306.0,
         "maliyet": 466.97,
-        "guncel_tl": 135099.0,
+        "guncel_tl": 132957.0,
         "onceki_tl": 135252.0,
-        "gunluk_kazanc_tl": -153.0,
-        "gunluk_yuzde": -0.11312217194570137,
+        "gunluk_kazanc_tl": -2295.0,
+        "gunluk_yuzde": -1.6968325791855203,
         "fiyat_eksik": false
       },
       {
@@ -166,10 +166,10 @@
         "kod_orjinal": "ORZAX",
         "adet": 874.0,
         "maliyet": 65.2,
-        "guncel_tl": 54799.8,
+        "guncel_tl": 54581.3,
         "onceki_tl": 55542.7,
-        "gunluk_kazanc_tl": -742.8999999999942,
-        "gunluk_yuzde": -1.3375295043272908,
+        "gunluk_kazanc_tl": -961.3999999999942,
+        "gunluk_yuzde": -1.7309205350117916,
         "fiyat_eksik": false
       }
     ],
