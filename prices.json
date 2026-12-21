@@ -1,12 +1,12 @@
 {
-  "son_guncelleme": "2026-12-21T12:31:05+03:00",
+  "son_guncelleme": "2026-12-21T14:31:17+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
     "btc_kaynak": "borsapy",
     "hisse_kaynak": "borsapy",
     "altin_kaynak": "borsapy",
-    "fon_kaynak": "onceki_snapshot"
+    "fon_kaynak": "borsapy"
   },
   "kurlar": {
     "usd_try": {
@@ -24,12 +24,12 @@
   },
   "hisseler": {
     "ARDYZ": {
-      "guncel": 46.28,
+      "guncel": 46.0,
       "onceki": 43.66,
       "yilbasi": 50.5
     },
     "MPARK": {
-      "guncel": 442.75,
+      "guncel": 447.25,
       "onceki": 447.75,
       "yilbasi": 463.0
     },
@@ -39,61 +39,61 @@
       "yilbasi": 64.75
     },
     "TCKRC": {
-      "guncel": 109.3,
+      "guncel": 111.3,
       "onceki": 109.3,
       "yilbasi": 131.7
     },
     "TRGYO": {
-      "guncel": 83.3,
+      "guncel": 83.4,
       "onceki": 84.15,
       "yilbasi": 99.95
     }
   },
   "fonlar_ve_emeklilik": {
+    "FFC": {
+      "guncel": 0.090123,
+      "onceki": 0.088895,
+      "yilbasi": 0.099452
+    },
+    "GHU": {
+      "guncel": 0.267169,
+      "onceki": 0.267252,
+      "yilbasi": 0.319144
+    },
     "HES": {
       "guncel": 0.578688,
       "onceki": 0.575925,
       "yilbasi": 0.801649
+    },
+    "IJC": {
+      "guncel": 13.435075,
+      "onceki": 13.139836,
+      "yilbasi": 16.488548
     },
     "KEZ": {
       "guncel": 0.475551,
       "onceki": 0.473735,
       "yilbasi": 0.512718
     },
-    "FFC": {
-      "guncel": 0.088895,
-      "onceki": 0.088895,
-      "yilbasi": 0.099452
-    },
-    "GHU": {
-      "guncel": 0.267169,
-      "onceki": 0.267169,
-      "yilbasi": 0.319144
-    },
-    "IJC": {
-      "guncel": 13.435075,
-      "onceki": 13.435075,
-      "yilbasi": 16.488548
-    },
     "KPC": {
       "guncel": 17.815436,
-      "onceki": 17.815436,
+      "onceki": 17.751234,
       "yilbasi": 21.685601
     },
     "KTJ": {
-      "guncel": 2.628746,
+      "guncel": 2.642526,
       "onceki": 2.628746,
       "yilbasi": 2.698068
     },
     "TFF": {
-      "guncel": 40.547469,
+      "guncel": 41.483424,
       "onceki": 40.547469,
       "yilbasi": 38.596631
     }
   },
   "kripto": {
     "BTC": {
-      "guncel": 2328693.0,
+      "guncel": 2318906.0,
       "onceki": 2385315.0,
       "yilbasi": 3720444.0
     }
