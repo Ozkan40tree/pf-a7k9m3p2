@@ -3850,6 +3850,30 @@
         "toplam": 3599717.776467
       },
       "genel_toplam": 7278415.448681001
+    },
+    "2026-12-29": {
+      "ozkan": {
+        "kategoriler": {
+          "hissefonu": 116467.709028,
+          "yurtdisifonu": 574685.1129079999,
+          "emeklilik": 2065452.0504380004,
+          "kripto": 166201.761495,
+          "alacak": 135000.0,
+          "hisse": 621410.8
+        },
+        "toplam": 3679217.4338690005
+      },
+      "derya": {
+        "kategoriler": {
+          "nakit": 0.0,
+          "emeklilik": 1073618.747443,
+          "altin": 1801323.28818,
+          "yurtdisifonu": 264202.339316,
+          "hissefonu": 439909.87708799995
+        },
+        "toplam": 3579054.252027
+      },
+      "genel_toplam": 7258271.685896
     }
   }
 }

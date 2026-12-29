@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-29T00:38:37+03:00",
+  "son_guncelleme": "2026-12-29T03:17:36+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
@@ -93,8 +93,8 @@
   },
   "kripto": {
     "BTC": {
-      "guncel": 2517595.0,
-      "onceki": 2542103.0,
+      "guncel": 2527745.0,
+      "onceki": 2529061.0,
       "yilbasi": 3720444.0
     }
   }
