@@ -1,26 +1,26 @@
 {
-  "son_guncelleme": "2026-12-30T21:38:42+03:00",
+  "son_guncelleme": "2026-12-31T00:47:16+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
     "btc_kaynak": "borsapy",
     "hisse_kaynak": "borsapy",
     "altin_kaynak": "borsapy",
-    "fon_kaynak": "borsapy"
+    "fon_kaynak": "onceki_snapshot"
   },
   "kurlar": {
     "usd_try": {
-      "guncel": 51.678,
-      "onceki": 51.6528
+      "guncel": 51.7103,
+      "onceki": 51.678
     },
     "eur_try": {
-      "guncel": 54.9659,
-      "onceki": 55.1514
+      "guncel": 54.9618,
+      "onceki": 54.9659
     }
   },
   "gram_altin_tl": {
-    "guncel": 5884.52,
-    "onceki": 5967.413
+    "guncel": 5867.112,
+    "onceki": 5884.52
   },
   "hisseler": {
     "ARDYZ": {
@@ -52,48 +52,48 @@
   "fonlar_ve_emeklilik": {
     "FFC": {
       "guncel": 0.092481,
-      "onceki": 0.09092,
+      "onceki": 0.092481,
       "yilbasi": 0.099452
     },
     "GHU": {
       "guncel": 0.279457,
-      "onceki": 0.269796,
+      "onceki": 0.279457,
       "yilbasi": 0.319144
     },
     "HES": {
       "guncel": 0.609639,
-      "onceki": 0.588354,
+      "onceki": 0.609639,
       "yilbasi": 0.801649
     },
     "IJC": {
       "guncel": 13.444727,
-      "onceki": 13.145535,
+      "onceki": 13.444727,
       "yilbasi": 16.488548
     },
     "KEZ": {
       "guncel": 0.493986,
-      "onceki": 0.478649,
+      "onceki": 0.493986,
       "yilbasi": 0.512718
     },
     "KPC": {
       "guncel": 18.580588,
-      "onceki": 17.813574,
+      "onceki": 18.580588,
       "yilbasi": 21.685601
     },
     "KTJ": {
       "guncel": 2.714444,
-      "onceki": 2.657087,
+      "onceki": 2.714444,
       "yilbasi": 2.698068
     },
     "TFF": {
       "guncel": 42.458228,
-      "onceki": 42.252737,
+      "onceki": 42.458228,
       "yilbasi": 38.596631
     }
   },
   "kripto": {
     "BTC": {
-      "guncel": 2498669.0,
+      "guncel": 2524729.0,
       "onceki": 2482479.0,
       "yilbasi": 3720444.0
     }
