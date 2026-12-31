@@ -1,12 +1,12 @@
 {
-  "son_guncelleme": "2026-12-31T10:32:55+03:00",
+  "son_guncelleme": "2026-12-31T12:31:37+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
     "btc_kaynak": "borsapy",
     "hisse_kaynak": "borsapy",
     "altin_kaynak": "borsapy",
-    "fon_kaynak": "onceki_snapshot"
+    "fon_kaynak": "borsapy"
   },
   "kurlar": {
     "usd_try": {
@@ -24,32 +24,37 @@
   },
   "hisseler": {
     "ARDYZ": {
-      "guncel": 52.65,
+      "guncel": 52.05,
       "onceki": 52.95,
       "yilbasi": 50.5
     },
     "MPARK": {
-      "guncel": 460.75,
+      "guncel": 461.0,
       "onceki": 459.75,
       "yilbasi": 463.0
     },
     "ORZAX": {
-      "guncel": 67.1,
+      "guncel": 66.95,
       "onceki": 67.6,
       "yilbasi": 64.75
     },
     "TCKRC": {
-      "guncel": 114.9,
+      "guncel": 112.9,
       "onceki": 114.5,
       "yilbasi": 131.7
     },
     "TRGYO": {
-      "guncel": 84.25,
+      "guncel": 84.35,
       "onceki": 84.0,
       "yilbasi": 99.95
     }
   },
   "fonlar_ve_emeklilik": {
+    "FFC": {
+      "guncel": 0.092963,
+      "onceki": 0.092481,
+      "yilbasi": 0.099452
+    },
     "GHU": {
       "guncel": 0.281936,
       "onceki": 0.279457,
@@ -60,25 +65,20 @@
       "onceki": 13.444727,
       "yilbasi": 16.488548
     },
+    "KEZ": {
+      "guncel": 0.49711,
+      "onceki": 0.493986,
+      "yilbasi": 0.512718
+    },
     "KPC": {
       "guncel": 18.766948,
       "onceki": 18.580588,
       "yilbasi": 21.685601
     },
-    "FFC": {
-      "guncel": 0.092481,
-      "onceki": 0.092481,
-      "yilbasi": 0.099452
-    },
     "HES": {
       "guncel": 0.609639,
       "onceki": 0.609639,
       "yilbasi": 0.801649
-    },
-    "KEZ": {
-      "guncel": 0.493986,
-      "onceki": 0.493986,
-      "yilbasi": 0.512718
     },
     "KTJ": {
       "guncel": 2.714444,
@@ -93,7 +93,7 @@
   },
   "kripto": {
     "BTC": {
-      "guncel": 2627480.0,
+      "guncel": 2609925.0,
       "onceki": 2574284.0,
       "yilbasi": 3720444.0
     }
