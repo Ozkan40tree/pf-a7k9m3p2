@@ -1,5 +1,5 @@
 {
-  "son_guncelleme": "2026-12-31T14:31:32+03:00",
+  "son_guncelleme": "2026-12-31T16:31:34+03:00",
   "kaynak": "borsapy + tefas-crawler (yedek: yfinance, TCMB, CoinGecko)",
   "kaynak_durumu": {
     "kur_kaynak": "borsapy",
@@ -24,17 +24,17 @@
   },
   "hisseler": {
     "ARDYZ": {
-      "guncel": 51.95,
+      "guncel": 51.9,
       "onceki": 52.95,
       "yilbasi": 50.5
     },
     "MPARK": {
-      "guncel": 459.0,
+      "guncel": 458.0,
       "onceki": 459.75,
       "yilbasi": 463.0
     },
     "ORZAX": {
-      "guncel": 67.2,
+      "guncel": 66.9,
       "onceki": 67.6,
       "yilbasi": 64.75
     },
@@ -44,7 +44,7 @@
       "yilbasi": 131.7
     },
     "TRGYO": {
-      "guncel": 84.55,
+      "guncel": 84.8,
       "onceki": 84.0,
       "yilbasi": 99.95
     }
@@ -93,7 +93,7 @@
   },
   "kripto": {
     "BTC": {
-      "guncel": 2625000.0,
+      "guncel": 2614975.0,
       "onceki": 2574284.0,
       "yilbasi": 3720444.0
     }
